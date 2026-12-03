@@ -29,10 +29,12 @@ Una ruta se evalúa como superior a otra aplicando los siguientes **criterios ba
 4. **Respeto estricto del presupuesto por nivel:** Garantizar que en cada nivel individual (del 10 al 60) la asignación realizada es válida tanto respecto al umbral acumulado de rama como a las dependencias de habilidades previas, asegurando que no existan retrocesos ni estados temporales ilegales.
 5. **Alineación con el rol declarado:** Maximizar el peso de los nodos pertenecientes a la rama primaria asignada al rol (por ejemplo, daño sostenido frente a soporte), evaluando si el conjunto de habilidades activadas al nivel 60 concentra al menos el grueso del presupuesto de 51 puntos en la especialización objetivo.
 
+## Instrucciones
+Para comprobar la compilacion de los ficheros fuentes se ejecuta la orden `rake check`
+
 ## Documentación adicional
 * [Configuración establecida para el objetivo 0](./docs/Objetivo0/configuracion.md)
 * [Imagen correspondiente al juego de rol hecho en clase](./docs/media/rolCliente.jpg)
 * [User-journeys](./docs/journeys.md)
 * [Historias de Usuario](./docs/historias.md)
 * [Milestones](./docs/milestones.md)
-
