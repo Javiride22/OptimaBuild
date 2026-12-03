@@ -22,6 +22,6 @@ Dado que esta herramienta se ejecutará de forma reiterada tanto en el desarroll
 
 | Herramienta | Dependencias extra | Tiempo de instalación | Tiempo de ejecución (`check`) | Evidencia |
 | :--- | :---: | :---: | :---: | :--- |
-| **Rake** | 0 (incluido en Ruby) | 0 s | *Pendiente* | *Captura de pantalla* |
-| **Thor** | 1 gema (`thor`) | *Pendiente* | *Pendiente* | *Captura de pantalla* |
-| **GNU Make** | 0 (estándar en Linux) | 0 s | *Pendiente* | *Captura de pantalla* |
+| **Rake** | 0 (incluido en Ruby) | 0 ms | *Pendiente* | *Captura de pantalla* |
+| **Thor** | 1 gema (`thor`) | 882.8 ms ± 296.0 ms | *Pendiente* | *Captura de pantalla* |
+| **GNU Make** | 0 (estándar en Linux) | 0 ms | *Pendiente* | *Captura de pantalla* |
