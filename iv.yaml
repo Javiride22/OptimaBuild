@@ -1,5 +1,5 @@
 lenguaje: ruby
 entidad: lib/optima_build/registro_personajes.rb
-Automatizar: 
+automatizar:
   fichero: Rakefile
   orden: rake
