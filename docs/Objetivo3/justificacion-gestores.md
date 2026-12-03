@@ -1,0 +1,3 @@
+# Selección y justificación del gestor de dependencias
+
+En Ruby, desde la version 2.6.0, se encuentra **Bundler** dentro de la biblioteca estandar como una librería (gem) por defecto, por lo que no hace falta instalación. Además tanto en las guías oficiales de [RubyGems](https://guides.rubygems.org/) (Gestor de paquetes y servidor de bibliotecas de Ruby) como en la documentación de [Bundler](https://bundler.io/) indican el uso de `Gemfile` + `bundle install` como la práctica estándar del lenguaje.
