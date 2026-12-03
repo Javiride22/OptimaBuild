@@ -25,3 +25,7 @@ Dado que esta herramienta se ejecutará de forma reiterada tanto en el desarroll
 | **Rake** | 0 (incluido en Ruby) | 0 ms | 243.0 ms ±  13.9 ms | [Ejecucion](../img/ejecucionRake.png) |
 | **Thor** | 1 gema (`thor`) | 882.8 ms ± 296.0 ms | 235.8 ms ±   9.5 ms | [Instalacion](../img/instalacionThor.png) / [Ejecucion](../img/ejecucionThor.png) |
 | **GNU Make** | 0 (estándar en Linux) | 0 ms | 568.0 ms ±  36.0 ms | [Ejecucion](../img/ejecucionMake.png) |
+
+## Decisión
+
+Se elige **Rake** como gestor de tareas del proyecto ya que presenta un tiempo de ejecución prácticamente idéntico a Thor, pero este introduce una dependencia externa que añade casi un segundo en cada instalación limpia del entorno y Make resulta más del doble de lento y obliga a mantener sintaxis ajena al lenguaje. Rake ofrece un rendimiento óptimo sin dependencias adicionales y permite definir todas las tareas en Ruby.
