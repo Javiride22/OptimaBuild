@@ -23,6 +23,6 @@ Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en
 
 - **Rake**: Dependencias externas: 0 / Pasos de instalación: 0 / Tiempo de preparación: 0 ms / [Captura de Disponibilidad](../img/disponibilidadRake.png)
 - **Thor**: Dependencia externas: 1 (thor) / Pasos de instalación: 1 (gem install thor --no-document) / Tiempo de preparación: 415ms +- 19.9ms / [Captura de Instalación](../img/instalacionThor.png)
-- **GNU Make**:
+- **GNU Make**: Dependencias externas: 0 / Pasos de instalación: 0 / Tiempo de preparación: 0 ms / [Captura de Disponibilidad](../img/disponibilidadMake.png)
 
 ## Decisión
