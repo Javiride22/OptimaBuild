@@ -21,7 +21,7 @@ Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en
 
 ### Mediciones y resultados
 
-- **Rake**: 
+- **Rake**: Dependencias externas: 0 / Pasos de instalación: 0 / Tiempo de preparación: 0 ms / [Captura de Disponibilidad](../img/disponibilidadRake.png)
 - **Thor**:
 - **GNU Make**:
 
