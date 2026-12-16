@@ -21,10 +21,25 @@ Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en
 
 ### Mediciones y resultados
 
-- **Rake**: Dependencias externas: 0 / Pasos de instalación: 0 / Tiempo de preparación: 0 ms / Tiempo de ejecución: 156ms +- 8.8ms / [Captura de Disponibilidad](../img/disponibilidadRake.png) [Captura de Ejecución](../img/ejecucionRake.png)
-- **Thor**: Dependencia externas: 1 (thor) / Pasos de instalación: 1 (gem install thor --no-document) / Tiempo de preparación: 415ms +- 19.9ms / Tiempo de ejecución: 156.5ms +- 18.6ms / [Captura de Instalación](../img/instalacionThor.png) [Captura de Ejecución](../img/ejecucionThor.png)
-- **GNU Make**: Dependencias externas: 0 / Pasos de instalación: 0 / Tiempo de preparación: 0 ms / Tiempo de ejecución: 68.5ms +- 7.6ms / [Captura de Disponibilidad](../img/disponibilidadMake.png) [Captura de Ejecución](../img/ejecucionMake.png)
+- **Rake**: 
+    - Dependencias externas: 0 
+    - Pasos de instalación: 0 
+    - Tiempo de preparación: 0 ms 
+    - Tiempo de ejecución: 156ms +- 8.8ms 
+    - Evidencias: [Captura de Disponibilidad](../img/disponibilidadRake.png) / [Captura de Ejecución](../img/ejecucionRake.png)
+- **Thor**: 
+    - Dependencia externas: 1 (thor) 
+    - Pasos de instalación: 1 (gem install thor --no-document) 
+    - Tiempo de preparación: 415ms +- 19.9ms 
+    - Tiempo de ejecución: 156.5ms +- 18.6ms 
+    - Evidencias: [Captura de Instalación](../img/instalacionThor.png) / [Captura de Ejecución](../img/ejecucionThor.png)
+- **GNU Make**: 
+    - Dependencias externas: 0 
+    - Pasos de instalación: 0 
+    - Tiempo de preparación: 0 ms 
+    - Tiempo de ejecución: 68.5ms +- 7.6ms 
+    - Evidencias: [Captura de Disponibilidad](../img/disponibilidadMake.png) / [Captura de Ejecución](../img/ejecucionMake.png)
 
 ## Decisión
 
-Teniendo en cuenta los resultados medidos en el entorno de trabajo, se elige **GNU Make** como gestor de tareas del proyecto al superar o igualar en cada uno de las criterios establecidos a las demás herramientas candidatas.
+Teniendo en cuenta los resultados medidos en el entorno de trabajo, se elige **GNU Make** como gestor de tareas del proyecto al superar o igualar en cada uno de los criterios establecidos a las demás herramientas candidatas.
