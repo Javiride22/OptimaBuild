@@ -1,6 +1,8 @@
 # Selección y justificación del gestor de dependencias
 
-En Ruby, desde la version 2.6.0, se encuentra **Bundler** dentro de la biblioteca estandar como una librería (gem) por defecto, por lo que no hace falta instalación. Además tanto en las guías oficiales de [RubyGems](https://guides.rubygems.org/) (Gestor de paquetes y servidor de bibliotecas de Ruby) como en la documentación de [Bundler](https://bundler.io/) indican el uso de `Gemfile` + `bundle install` como la práctica estándar del lenguaje.
+En Ruby, desde la versión 2.6.0, se encuentra **Bundler** dentro de la biblioteca estándar como una librería (gem) por defecto, por lo que no hace falta instalación. Además, tanto las guías oficiales de [RubyGems](https://guides.rubygems.org/) como la documentación de [Bundler](https://bundler.io/) indican el uso de `Gemfile` + `bundle install` como la práctica estándar del lenguaje.
+
+# Selección y justificación del gestor de tareas
 
 ### Criterios de evaluación
 
@@ -10,8 +12,6 @@ Dado que la herramienta se ejecutará de forma reiterada tanto en el entorno loc
 2. **Pasos de instalación necesarios:** Número de órdenes o gestiones previas requeridas para disponer de la herramienta funcional en el entorno actual (siendo 0 si ya viene disponible de serie).
 3. **Tiempo de preparación del entorno:** Tiempo medio (y desviación estándar) medido con `hyperfine` necesario para instalar y dejar operativa la herramienta.
 4. **Tiempo de ejecución de la comprobación sintáctica (`check`):** Tiempo medio (y desviación estándar) medido con `hyperfine` al ejecutar la misma orden de validación de sintaxis (`ruby -c`) sobre los ficheros fuente del proyecto.
-
-# Selección y justificación del gestor de tareas
 
 Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en Ruby, se han seleccionado tres candidatos habituales:
 
