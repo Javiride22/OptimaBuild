@@ -23,6 +23,6 @@ Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en
 
 - **Rake**: Dependencias externas: 0 / Pasos de instalación: 0 / Tiempo de preparación: 0 ms / Tiempo de ejecución: 156ms +- 8.8ms / [Captura de Disponibilidad](../img/disponibilidadRake.png) [Captura de Ejecución](../img/ejecucionRake.png)
 - **Thor**: Dependencia externas: 1 (thor) / Pasos de instalación: 1 (gem install thor --no-document) / Tiempo de preparación: 415ms +- 19.9ms / Tiempo de ejecución: 156.5ms +- 18.6ms / [Captura de Instalación](../img/instalacionThor.png) [Captura de Ejecución](../img/ejecucionThor.png)
-- **GNU Make**: Dependencias externas: 0 / Pasos de instalación: 0 / Tiempo de preparación: 0 ms / [Captura de Disponibilidad](../img/disponibilidadMake.png)
+- **GNU Make**: Dependencias externas: 0 / Pasos de instalación: 0 / Tiempo de preparación: 0 ms / Tiempo de ejecución: 68.5ms +- 7.6ms / [Captura de Disponibilidad](../img/disponibilidadMake.png) [Captura de Ejecución](../img/ejecucionMake.png)
 
 ## Decisión
