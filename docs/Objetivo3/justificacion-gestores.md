@@ -26,3 +26,5 @@ Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en
 - **GNU Make**: Dependencias externas: 0 / Pasos de instalación: 0 / Tiempo de preparación: 0 ms / Tiempo de ejecución: 68.5ms +- 7.6ms / [Captura de Disponibilidad](../img/disponibilidadMake.png) [Captura de Ejecución](../img/ejecucionMake.png)
 
 ## Decisión
+
+Teniendo en cuenta los resultados medidos en el entorno de trabajo, se elige **GNU Make** como gestor de tareas del proyecto al superar o igualar en cada uno de las criterios establecidos a las demás herramientas candidatas.
