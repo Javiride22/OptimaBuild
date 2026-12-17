@@ -3,3 +3,4 @@ entidad: lib/optima_build/registro_personajes.rb
 automatizar:
   fichero: Makefile
   orden: make
+test: test/optima_build_test.rb
