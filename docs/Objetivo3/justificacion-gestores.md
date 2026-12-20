@@ -21,8 +21,8 @@ Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en
 
 - **Rake**: 
     - Coste de instalación: 0
-    - Tiempo de ejecución: 
-    - Evidencias:
+    - Tiempo de ejecución: 153.1ms +- 14.4ms
+    - Evidencias: [Tiempo de Ejecución](../img/ejecucionRake.png)
 - **Thor**: 
     - Coste de instalación: 555.9ms +- 62.9ms
     - Tiempo de ejecución: 
