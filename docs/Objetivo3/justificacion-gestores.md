@@ -20,21 +20,15 @@ Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en
 ### Mediciones y resultados
 
 - **Rake**: 
-    - Dependencias externas: 
-    - Pasos de instalación: 
-    - Tiempo de preparación: 
+    - Coste de instalación: 
     - Tiempo de ejecución: 
     - Evidencias: [](../img/disponibilidadRake.png) / [](../img/ejecucionRake.png)
 - **Thor**: 
-    - Dependencia externas:
-    - Pasos de instalación: 
-    - Tiempo de preparación:
+    - Coste de instalación:
     - Tiempo de ejecución: 
     - Evidencias: [](../img/instalacionThor.png) / [](../img/ejecucionThor.png)
 - **GNU Make**: 
-    - Dependencias externas: 
-    - Pasos de instalación: 
-    - Tiempo de preparación: 
+    - Coste de instalación: 
     - Tiempo de ejecución:
     - Evidencias: [](../img/disponibilidadMake.png) / [](../img/ejecucionMake.png)
 
