@@ -20,16 +20,16 @@ Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en
 ### Mediciones y resultados
 
 - **Rake**: 
-    - Coste de instalación: 
+    - Coste de instalación: 0
     - Tiempo de ejecución: 
-    - Evidencias: [](../img/disponibilidadRake.png) / [](../img/ejecucionRake.png)
+    - Evidencias:
 - **Thor**: 
     - Coste de instalación:
     - Tiempo de ejecución: 
-    - Evidencias: [](../img/instalacionThor.png) / [](../img/ejecucionThor.png)
+    - Evidencias:
 - **GNU Make**: 
     - Coste de instalación: 
     - Tiempo de ejecución:
-    - Evidencias: [](../img/disponibilidadMake.png) / [](../img/ejecucionMake.png)
+    - Evidencias:
 
 ## Decisión
