@@ -39,5 +39,3 @@ Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en
     - Evidencias: [](../img/disponibilidadMake.png) / [](../img/ejecucionMake.png)
 
 ## Decisión
-
-Teniendo en cuenta los resultados medidos en el entorno de trabajo, se elige **GNU Make** como gestor de tareas del proyecto al superar o igualar en cada uno de los criterios establecidos a las demás herramientas candidatas.
