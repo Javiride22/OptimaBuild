@@ -25,8 +25,8 @@ Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en
     - Evidencias: [Tiempo de Ejecución](../img/ejecucionRake.png)
 - **Thor**: 
     - Coste de instalación: 555.9ms +- 62.9ms
-    - Tiempo de ejecución: 
-    - Evidencias: [Coste de Instalación](../img/instalacionThor.png)
+    - Tiempo de ejecución: 130.9ms +- 10.8ms
+    - Evidencias: [Coste de Instalación](../img/instalacionThor.png) / [Tiempo de Ejecución](../img/ejecucionThor.png)
 - **GNU Make**: 
     - Coste de instalación: 0
     - Tiempo de ejecución:
