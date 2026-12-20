@@ -6,12 +6,10 @@ En Ruby, desde la versión 2.6.0, se encuentra **Bundler** dentro de la bibliote
 
 ### Criterios de evaluación
 
-Dado que la herramienta se ejecutará de forma reiterada tanto en el entorno local de desarrollo como en futuras automatizaciones del proyecto, se prioriza minimizar la sobrecarga de instalación, mantenimiento y configuración adicional. La elección se apoyará en los siguientes criterios objetivos y medibles:
+Dado que la herramienta se ejecutará de forma reiterada tanto en el entorno local de desarrollo como en futuras automatizaciones del proyecto, se prioriza minimizar la sobrecarga de instalación, mantenimiento y configuración adicional. La elección se apoyará en los siguientes criterios en orden de prioridad (si hay empate en el primero, se decide con el segundo):
 
-1. **Dependencias externas requeridas:** Número de paquetes, gemas o binarios adicionales que es necesario instalar y mantener sobre el entorno base de Ruby. Se prioriza el menor valor posible para evitar gestionar librerías extra o posibles conflictos.
-2. **Pasos de instalación necesarios:** Número de órdenes o gestiones previas requeridas para disponer de la herramienta funcional en el entorno actual (siendo 0 si ya viene disponible de serie).
-3. **Tiempo de preparación del entorno:** Tiempo medio (y desviación estándar) medido con `hyperfine` necesario para instalar y dejar operativa la herramienta.
-4. **Tiempo de ejecución de la comprobación sintáctica (`check`):** Tiempo medio (y desviación estándar) medido con `hyperfine` al ejecutar la misma orden de validación de sintaxis (`ruby -c`) sobre los ficheros fuente del proyecto.
+1. **Coste de instalación:** Número de dependencias externas que hay que instalar y mantener sobre el entorno base (incluyendo el tiempo medio de instalación medido con `hyperfine` cuando sea distinto de `0`).
+2. **Tiempo de ejecución de la comprobación sintáctica (`check`):** Tiempo medio (y desviación estándar) medido con `hyperfine` al ejecutar la misma orden de validación de sintaxis (`ruby -c`) sobre los ficheros fuente del proyecto.
 
 Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en Ruby, se han seleccionado tres candidatos habituales:
 
