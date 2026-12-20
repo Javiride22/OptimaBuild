@@ -32,4 +32,6 @@ Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en
     - Tiempo de ejecución: 90.6ms +- 7.1ms
     - Evidencias: [Tiempo de Ejecucion](../img/ejecucionMake.png)
 
-## Decisión
+### Decisión
+
+Aplicando los dos criterios objetivos en el orden de prioridad establecido se elige **GNU Make** como gestor de tareas del proyecto.
