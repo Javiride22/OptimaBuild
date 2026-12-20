@@ -29,7 +29,7 @@ Para evaluar opciones que puedan cubrir estos criterios dentro de un proyecto en
     - Evidencias: [Coste de Instalación](../img/instalacionThor.png) / [Tiempo de Ejecución](../img/ejecucionThor.png)
 - **GNU Make**: 
     - Coste de instalación: 0
-    - Tiempo de ejecución:
-    - Evidencias:
+    - Tiempo de ejecución: 90.6ms +- 7.1ms
+    - Evidencias: [Tiempo de Ejecucion](../img/ejecucionMake.png)
 
 ## Decisión
