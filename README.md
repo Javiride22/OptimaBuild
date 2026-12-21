@@ -30,7 +30,8 @@ Una ruta se evalúa como superior a otra aplicando los siguientes **criterios ba
 5. **Alineación con el rol declarado:** Maximizar el peso de los nodos pertenecientes a la rama primaria asignada al rol (por ejemplo, daño sostenido frente a soporte), evaluando si el conjunto de habilidades activadas al nivel 60 concentra al menos el grueso del presupuesto de 51 puntos en la especialización objetivo.
 
 ## Instrucciones
-Para comprobar la compilacion de los ficheros fuentes se ejecuta la orden `make check`
+- Para comprobar la compilacion de los ficheros fuentes se ejecuta la orden `make check`
+- Para comprobar el funcionamiento de la lógica implementada mediante tests se ejecuta la orden `make test`
 
 ## Documentación adicional
 * [Configuración establecida para el objetivo 0](./docs/Objetivo0/configuracion.md)
