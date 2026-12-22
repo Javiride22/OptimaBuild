@@ -4,7 +4,7 @@ En Ruby, desde la versión 2.6.0, se encuentra **Bundler** dentro de la bibliote
 
 # Selección y justificación del gestor de tareas
 
-### Criterios de evaluación
+### Parámetros y normas de evaluación
 
 Dado que la herramienta se ejecutará de forma reiterada tanto en el entorno local de desarrollo como en futuras automatizaciones del proyecto, se prioriza minimizar la sobrecarga de instalación, mantenimiento y configuración adicional. La elección se apoyará en los siguientes criterios en orden de prioridad (si hay empate en el primero, se decide con el segundo):
 
